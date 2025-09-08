@@ -1,0 +1,17 @@
+server:
+  port: 8084
+
+spring:
+  application:
+    name: web-ui-service
+  thymeleaf:
+    prefix: classpath:/templates/
+    suffix: .html
+    cache: false
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://hospital-discovery-service:8761/eureka/
+  instance:
+    prefer-ip-address: true
